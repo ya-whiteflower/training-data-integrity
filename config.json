@@ -1,0 +1,69 @@
+{
+  "base_seed": 4170,
+  "bootstrap_seed": 984133,
+  "bootstrap_samples": 2000,
+  "reference_repeats": 20,
+  "calibration_repeats": 40,
+  "evaluation_repeats": 10,
+  "training_size": 800,
+  "stages": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "change_fractions": [
+    0.01,
+    0.1
+  ],
+  "masks": [
+    "full",
+    "no_A2",
+    "none"
+  ],
+  "methods": [
+    "H",
+    "P",
+    "T",
+    "J"
+  ],
+  "epochs": 30,
+  "windows": [
+    10,
+    20,
+    30
+  ],
+  "record_threshold": 0.95,
+  "target_fpr": 0.05,
+  "generator": {
+    "n_samples": 1000,
+    "n_features": 10,
+    "n_informative": 6,
+    "n_redundant": 2,
+    "n_repeated": 0,
+    "n_classes": 2,
+    "n_clusters_per_class": 2,
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "class_sep": 1.5,
+    "flip_y": 0
+  },
+  "hidden": [
+    32,
+    16
+  ],
+  "lr": 0.001,
+  "batch_size": 32,
+  "threads": 1,
+  "smoke": {
+    "reference_repeats": 2,
+    "calibration_repeats": 2,
+    "evaluation_repeats": 2,
+    "epochs": 3,
+    "windows": [
+      3
+    ]
+  }
+}
